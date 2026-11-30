@@ -70,7 +70,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "Lunar-Matrix-cPtQhZUo.expresshost.cloud",
+              "address": "Rising-Bolt-lsazGLp1.expresshost.cloud",
               "port": 443,
               "users": [
                 {
