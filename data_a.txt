@@ -158,7 +158,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "Rising-Bolt-lsazGLp1.expresshost.cloud",
+              "address": "147.45.230.245",
               "port": 443,
               "users": [
                 {
@@ -991,7 +991,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "Rising-Bolt-lsazGLp1.expresshost.cloud",
+              "address": "147.45.230.245",
               "port": 443,
               "users": [
                 {
