@@ -205,7 +205,7 @@
           "realitySettings": {
             "fingerprint": "edge",
             "publicKey": "KFKKiNG5DnlsU_7sNJh-V9s3VTFXt0nE5qDS_GrEXgI",
-            "serverName": "www.cloudflare.com",
+            "serverName": "sbp.24lunar.ru",
             "shortId": "eefadf7fd943bd02"
           },
           "security": "reality",
@@ -884,7 +884,7 @@
           "realitySettings": {
             "fingerprint": "edge",
             "publicKey": "KFKKiNG5DnlsU_7sNJh-V9s3VTFXt0nE5qDS_GrEXgI",
-            "serverName": "www.cloudflare.com",
+            "serverName": "sbp.24lunar.ru",
             "shortId": "eefadf7fd943bd02"
           },
           "security": "reality",
