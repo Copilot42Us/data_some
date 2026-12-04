@@ -129,6 +129,36 @@
         "settings": {
           "vnext": [
             {
+              "address": "3.24lunar.ru",
+              "port": 443,
+              "users": [
+                {
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision",
+                  "id": "256bd8e8-74bb-443f-a911-c49b5867c137"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "realitySettings": {
+            "fingerprint": "edge",
+            "publicKey": "fCVbdHqx5LtAvF5Mnr8H659AZdU2aHoJB01XLPs44Ag",
+            "serverName": "3.24lunar.ru",
+            "shortId": "aadddf1ad064bd82"
+          },
+          "security": "reality",
+          "tcpSettings": {}
+        },
+        "tag": "proxy-3"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
               "address": "147.45.230.245",
               "port": 443,
               "users": [
@@ -152,7 +182,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-3"
+        "tag": "proxy-4"
       },
       {
         "protocol": "vless",
@@ -182,7 +212,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-4"
+        "tag": "proxy-5"
       },
       {
         "protocol": "vless",
@@ -1313,7 +1343,7 @@
         "tag": "block"
       }
     ],
-    "remarks": "🇵🇱 Польша 1",
+    "remarks": "🇵🇱 Польша ☃️",
     "routing": {
       "domainStrategy": "IPIfNonMatch",
       "rules": [
@@ -1870,6 +1900,36 @@
       "serverDescription": "Обход блокировок Google"
     },
     "outbounds": [
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "3.24lunar.ru",
+              "port": 443,
+              "users": [
+                {
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision",
+                  "id": "256bd8e8-74bb-443f-a911-c49b5867c137"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "realitySettings": {
+            "fingerprint": "edge",
+            "publicKey": "fCVbdHqx5LtAvF5Mnr8H659AZdU2aHoJB01XLPs44Ag",
+            "serverName": "3.24lunar.ru",
+            "shortId": "aadddf1ad064bd82"
+          },
+          "security": "reality",
+          "tcpSettings": {}
+        },
+        "tag": "proxy"
+      },
       {
         "protocol": "freedom",
         "tag": "direct"
