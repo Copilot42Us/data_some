@@ -129,7 +129,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "3.24lunar.ru",
+              "address": "147.45.242.105",
               "port": 443,
               "users": [
                 {
@@ -146,7 +146,7 @@
           "realitySettings": {
             "fingerprint": "edge",
             "publicKey": "fCVbdHqx5LtAvF5Mnr8H659AZdU2aHoJB01XLPs44Ag",
-            "serverName": "sbp.24lunar.ru",
+            "serverName": "www.cloudflare.com",
             "shortId": "aadddf1ad064bd82"
           },
           "security": "reality",
@@ -176,7 +176,7 @@
           "realitySettings": {
             "fingerprint": "edge",
             "publicKey": "u3tC2lHvxAht--itIui9vxN2mlPg5rlqpOYs_nPO6Tg",
-            "serverName": "sbp.24lunar.ru",
+            "serverName": "www.cloudflare.com",
             "shortId": "aefbdf7ff193bd56"
           },
           "security": "reality",
@@ -206,7 +206,7 @@
           "realitySettings": {
             "fingerprint": "edge",
             "publicKey": "KFKKiNG5DnlsU_7sNJh-V9s3VTFXt0nE5qDS_GrEXgI",
-            "serverName": "sbp.24lunar.ru",
+            "serverName": "www.cloudflare.com",
             "shortId": "eefadf7fd943bd02"
           },
           "security": "reality",
@@ -518,7 +518,7 @@
           "realitySettings": {
             "fingerprint": "edge",
             "publicKey": "u3tC2lHvxAht--itIui9vxN2mlPg5rlqpOYs_nPO6Tg",
-            "serverName": "sbp.24lunar.ru",
+            "serverName": "www.cloudflare.com",
             "shortId": "aefbdf7ff193bd56"
           },
           "security": "reality",
@@ -548,7 +548,7 @@
           "realitySettings": {
             "fingerprint": "edge",
             "publicKey": "KFKKiNG5DnlsU_7sNJh-V9s3VTFXt0nE5qDS_GrEXgI",
-            "serverName": "sbp.24lunar.ru",
+            "serverName": "www.cloudflare.com",
             "shortId": "eefadf7fd943bd02"
           },
           "security": "reality",
@@ -1309,7 +1309,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "3.24lunar.ru",
+              "address": "147.45.242.105",
               "port": 443,
               "users": [
                 {
@@ -1326,7 +1326,7 @@
           "realitySettings": {
             "fingerprint": "edge",
             "publicKey": "fCVbdHqx5LtAvF5Mnr8H659AZdU2aHoJB01XLPs44Ag",
-            "serverName": "sbp.24lunar.ru",
+            "serverName": "www.cloudflare.com",
             "shortId": "aadddf1ad064bd82"
           },
           "security": "reality",
@@ -1902,6 +1902,142 @@
       }
     ],
     "remarks": "🇷🇺 Россия | Обход LTE ",
+    "routing": {
+      "domainStrategy": "IPIfNonMatch",
+      "rules": [
+        {
+          "domain": [
+            "domain:max.ru",
+            "domain:*.max.ru",
+            "domain:vk.com",
+            "domain:*.vk.com",
+            "domain:vkvideo.ru",
+            "domain:*.vkvideo.ru",
+            "domain:vkuser.net",
+            "domain:*.vkuser.net"
+          ],
+          "outboundTag": "direct",
+          "type": "field"
+        },
+        {
+          "ip": [
+            "geoip:ru"
+          ],
+          "outboundTag": "direct",
+          "type": "field"
+        },
+        {
+          "domain": [
+            "geosite:category-ru"
+          ],
+          "outboundTag": "direct",
+          "type": "field"
+        },
+        {
+          "ip": [
+            "geoip:private"
+          ],
+          "outboundTag": "block",
+          "type": "field"
+        },
+        {
+          "domain": [
+            "geosite:private"
+          ],
+          "outboundTag": "block",
+          "type": "field"
+        },
+        {
+          "outboundTag": "direct",
+          "protocol": [
+            "bittorrent"
+          ],
+          "type": "field"
+        }
+      ]
+    }
+  },
+  {
+    "dns": {
+      "servers": [
+        "1.1.1.1",
+        "8.8.8.8"
+      ]
+    },
+    "inbounds": [
+      {
+        "listen": "127.0.0.1",
+        "port": 10808,
+        "protocol": "socks",
+        "settings": {
+          "udp": true
+        },
+        "sniffing": {
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ],
+          "enabled": true
+        },
+        "tag": "socks"
+      },
+      {
+        "listen": "127.0.0.1",
+        "port": 10809,
+        "protocol": "http",
+        "sniffing": {
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ],
+          "enabled": true
+        },
+        "tag": "http"
+      }
+    ],
+    "outbounds": [
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "chrome-orbit-hoioja3w.expresshost.cloud",
+              "port": 443,
+              "users": [
+                {
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision",
+                  "id": "256bd8e8-74bb-443f-a911-c49b5867c137"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "realitySettings": {
+            "fingerprint": "firefox",
+            "publicKey": "n6WCQ7icTaQ_SQWijZBicTYK9XrHClF-ctm1IJdZfiE",
+            "serverName": "chrome-orbit-hoioja3w.expresshost.cloud",
+            "shortId": "6f8cc13dec901c60"
+          },
+          "security": "reality",
+          "tcpSettings": {}
+        },
+        "tag": "proxy"
+      },
+      {
+        "protocol": "freedom",
+        "tag": "direct"
+      },
+      {
+        "protocol": "blackhole",
+        "tag": "block"
+      }
+    ],
+    "remarks": "🇵🇱 ex4.",
     "routing": {
       "domainStrategy": "IPIfNonMatch",
       "rules": [
