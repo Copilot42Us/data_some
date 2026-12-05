@@ -1716,6 +1716,36 @@
         "tag": "proxy"
       },
       {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "bs1.24lunar.ru",
+              "port": 440,
+              "users": [
+                {
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision",
+                  "id": "256bd8e8-74bb-443f-a911-c49b5867c137"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "realitySettings": {
+            "fingerprint": "edge",
+            "publicKey": "8XuR5eYUYkMPryMPKjEls8e9yS9LlI4VI2zKyZsFwjI",
+            "serverName": "bs1.24lunar.ru",
+            "shortId": "42cf576e66ebbde0"
+          },
+          "security": "reality",
+          "tcpSettings": {}
+        },
+        "tag": "proxy-2"
+      },
+      {
         "protocol": "freedom",
         "tag": "direct"
       },
