@@ -170,43 +170,13 @@
           "realitySettings": {
             "fingerprint": "edge",
             "publicKey": "fCVbdHqx5LtAvF5Mnr8H659AZdU2aHoJB01XLPs44Ag",
-            "serverName": "www.cloudflare.com",
+            "serverName": "www.intel.com",
             "shortId": "aadddf1ad064bd82"
           },
           "security": "reality",
           "tcpSettings": {}
         },
         "tag": "proxy-4"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "electric-matrix-n5b4pbda.expresshost.cloud",
-              "port": 443,
-              "users": [
-                {
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision",
-                  "id": "256bd8e8-74bb-443f-a911-c49b5867c137"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "realitySettings": {
-            "fingerprint": "firefox",
-            "publicKey": "97UOZqzZ6IdabukHrFR_t6kejBLfTaQ7eLhAQRMPLmM",
-            "serverName": "electric-matrix-n5b4pbda.expresshost.cloud",
-            "shortId": "f1be2f2e1a1b711b"
-          },
-          "security": "reality",
-          "tcpSettings": {}
-        },
-        "tag": "proxy-5"
       },
       {
         "protocol": "vless",
@@ -502,36 +472,6 @@
           "tcpSettings": {}
         },
         "tag": "proxy"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "electric-matrix-n5b4pbda.expresshost.cloud",
-              "port": 443,
-              "users": [
-                {
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision",
-                  "id": "256bd8e8-74bb-443f-a911-c49b5867c137"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "realitySettings": {
-            "fingerprint": "firefox",
-            "publicKey": "97UOZqzZ6IdabukHrFR_t6kejBLfTaQ7eLhAQRMPLmM",
-            "serverName": "electric-matrix-n5b4pbda.expresshost.cloud",
-            "shortId": "f1be2f2e1a1b711b"
-          },
-          "security": "reality",
-          "tcpSettings": {}
-        },
-        "tag": "proxy-2"
       },
       {
         "protocol": "freedom",
@@ -1433,7 +1373,7 @@
           "realitySettings": {
             "fingerprint": "edge",
             "publicKey": "fCVbdHqx5LtAvF5Mnr8H659AZdU2aHoJB01XLPs44Ag",
-            "serverName": "www.cloudflare.com",
+            "serverName": "www.intel.com",
             "shortId": "aadddf1ad064bd82"
           },
           "security": "reality",
@@ -2019,7 +1959,7 @@
           "realitySettings": {
             "fingerprint": "edge",
             "publicKey": "fCVbdHqx5LtAvF5Mnr8H659AZdU2aHoJB01XLPs44Ag",
-            "serverName": "www.cloudflare.com",
+            "serverName": "www.intel.com",
             "shortId": "aadddf1ad064bd82"
           },
           "security": "reality",
