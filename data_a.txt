@@ -906,7 +906,7 @@
           "realitySettings": {
             "fingerprint": "edge",
             "publicKey": "KFKKiNG5DnlsU_7sNJh-V9s3VTFXt0nE5qDS_GrEXgI",
-            "serverName": "www.cloudflare.com",
+            "serverName": "www.apple.com",
             "shortId": "eefadf7fd943bd02"
           },
           "security": "reality",
