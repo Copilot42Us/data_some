@@ -46,7 +46,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "147.45.230.245",
+              "address": "31.130.131.223",
               "port": 443,
               "users": [
                 {
@@ -62,9 +62,9 @@
           "network": "tcp",
           "realitySettings": {
             "fingerprint": "edge",
-            "publicKey": "u3tC2lHvxAht--itIui9vxN2mlPg5rlqpOYs_nPO6Tg",
-            "serverName": "www.samsung.com",
-            "shortId": "aefbdf7ff193bd56"
+            "publicKey": "KFKKiNG5DnlsU_7sNJh-V9s3VTFXt0nE5qDS_GrEXgI",
+            "serverName": "www.apple.com",
+            "shortId": "eefadf7fd943bd02"
           },
           "security": "reality",
           "tcpSettings": {}
@@ -80,7 +80,7 @@
         "tag": "block"
       }
     ],
-    "remarks": "🇩🇪 Германия ☃️",
+    "remarks": "🇩🇪 Германия быстрый ⚡",
     "routing": {
       "domainStrategy": "IPIfNonMatch",
       "rules": [
@@ -200,36 +200,6 @@
         "settings": {
           "vnext": [
             {
-              "address": "147.45.230.245",
-              "port": 443,
-              "users": [
-                {
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision",
-                  "id": "256bd8e8-74bb-443f-a911-c49b5867c137"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "realitySettings": {
-            "fingerprint": "edge",
-            "publicKey": "u3tC2lHvxAht--itIui9vxN2mlPg5rlqpOYs_nPO6Tg",
-            "serverName": "www.samsung.com",
-            "shortId": "aefbdf7ff193bd56"
-          },
-          "security": "reality",
-          "tcpSettings": {}
-        },
-        "tag": "proxy"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
               "address": "nl7.24lunar.ru",
               "port": 443,
               "users": [
@@ -249,6 +219,36 @@
             "publicKey": "PxDQzOaXO4BhoQhnmuBEbf4NecQhkzpi2ZaSrR9gWDk",
             "serverName": "sbp.24lunar.ru",
             "shortId": "aefbcf7fc283bd55"
+          },
+          "security": "reality",
+          "tcpSettings": {}
+        },
+        "tag": "proxy"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "147.45.230.245",
+              "port": 443,
+              "users": [
+                {
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision",
+                  "id": "256bd8e8-74bb-443f-a911-c49b5867c137"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "realitySettings": {
+            "fingerprint": "edge",
+            "publicKey": "u3tC2lHvxAht--itIui9vxN2mlPg5rlqpOYs_nPO6Tg",
+            "serverName": "www.samsung.com",
+            "shortId": "aefbdf7ff193bd56"
           },
           "security": "reality",
           "tcpSettings": {}
@@ -959,7 +959,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "31.130.131.223",
+              "address": "147.45.230.245",
               "port": 443,
               "users": [
                 {
@@ -975,9 +975,9 @@
           "network": "tcp",
           "realitySettings": {
             "fingerprint": "edge",
-            "publicKey": "KFKKiNG5DnlsU_7sNJh-V9s3VTFXt0nE5qDS_GrEXgI",
-            "serverName": "www.apple.com",
-            "shortId": "eefadf7fd943bd02"
+            "publicKey": "u3tC2lHvxAht--itIui9vxN2mlPg5rlqpOYs_nPO6Tg",
+            "serverName": "www.samsung.com",
+            "shortId": "aefbdf7ff193bd56"
           },
           "security": "reality",
           "tcpSettings": {}
@@ -993,7 +993,7 @@
         "tag": "block"
       }
     ],
-    "remarks": "🇩🇪 Германия ⛄️",
+    "remarks": "🇩🇪 Германия ☃️",
     "routing": {
       "domainStrategy": "IPIfNonMatch",
       "rules": [
