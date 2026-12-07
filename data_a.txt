@@ -80,7 +80,7 @@
           "realitySettings": {
             "fingerprint": "edge",
             "publicKey": "u3tC2lHvxAht--itIui9vxN2mlPg5rlqpOYs_nPO6Tg",
-            "serverName": "www.cloudflare.com",
+            "serverName": "www.samsung.com",
             "shortId": "aefbdf7ff193bd56"
           },
           "security": "reality",
@@ -110,7 +110,7 @@
           "realitySettings": {
             "fingerprint": "edge",
             "publicKey": "u3tC2lHvxAht--itIui9vxN2mlPg5rlqpOYs_nPO6Tg",
-            "serverName": "www.cloudflare.com",
+            "serverName": "www.samsung.com",
             "shortId": "aefbdf7ff193bd56"
           },
           "security": "reality",
@@ -465,7 +465,7 @@
           "realitySettings": {
             "fingerprint": "edge",
             "publicKey": "u3tC2lHvxAht--itIui9vxN2mlPg5rlqpOYs_nPO6Tg",
-            "serverName": "www.cloudflare.com",
+            "serverName": "www.samsung.com",
             "shortId": "aefbdf7ff193bd56"
           },
           "security": "reality",
