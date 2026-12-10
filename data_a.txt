@@ -990,36 +990,6 @@
         "settings": {
           "vnext": [
             {
-              "address": "nl3.24lunar.ru",
-              "port": 443,
-              "users": [
-                {
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision",
-                  "id": "256bd8e8-74bb-443f-a911-c49b5867c137"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "realitySettings": {
-            "fingerprint": "qq",
-            "publicKey": "k_nUHnqDD9IQxugoncT9S4kEFpQSA91bOFbzjWB5yUU",
-            "serverName": "nl3.24lunar.ru",
-            "shortId": "1853743578c03816"
-          },
-          "security": "reality",
-          "tcpSettings": {}
-        },
-        "tag": "proxy-32"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
               "address": "nl5.24lunar.ru",
               "port": 443,
               "users": [
@@ -1043,7 +1013,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-33"
+        "tag": "proxy-32"
       },
       {
         "protocol": "vless",
@@ -1073,7 +1043,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-34"
+        "tag": "proxy-33"
       },
       {
         "protocol": "vless",
@@ -1103,75 +1073,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-35"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "neon-vertex-xvxfilea.expresshost.cloud",
-              "port": 443,
-              "users": [
-                {
-                  "encryption": "none",
-                  "flow": "",
-                  "id": "256bd8e8-74bb-443f-a911-c49b5867c137"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "realitySettings": {
-            "fingerprint": "qq",
-            "publicKey": "eQe3J8oUrFaMD6c3Cv092xgxrrEaQeSEykXD8qfOGBc",
-            "serverName": "neon-vertex-xvxfilea.expresshost.cloud",
-            "shortId": "78fa611930d67e86"
-          },
-          "security": "reality",
-          "xhttpSettings": {
-            "host": "",
-            "mode": "auto",
-            "path": "/975f700b1e"
-          }
-        },
-        "tag": "proxy-36"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "hyper-flux-boucv4x1.expresshost.cloud",
-              "port": 443,
-              "users": [
-                {
-                  "encryption": "none",
-                  "flow": "",
-                  "id": "256bd8e8-74bb-443f-a911-c49b5867c137"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "realitySettings": {
-            "fingerprint": "edge",
-            "publicKey": "jABReOIG_F9VYOR6E09XN7iaxqhlrxlbHg6-IcZ6GDY",
-            "serverName": "hyper-flux-boucv4x1.expresshost.cloud",
-            "shortId": "9e27f291c86719ea"
-          },
-          "security": "reality",
-          "xhttpSettings": {
-            "host": "",
-            "mode": "auto",
-            "path": "/d11d5f38b1"
-          }
-        },
-        "tag": "proxy-37"
+        "tag": "proxy-34"
       },
       {
         "protocol": "vless",
@@ -2039,74 +1941,6 @@
         "tag": "proxy-20"
       },
       {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "neon-vertex-xvxfilea.expresshost.cloud",
-              "port": 443,
-              "users": [
-                {
-                  "encryption": "none",
-                  "flow": "",
-                  "id": "256bd8e8-74bb-443f-a911-c49b5867c137"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "realitySettings": {
-            "fingerprint": "qq",
-            "publicKey": "eQe3J8oUrFaMD6c3Cv092xgxrrEaQeSEykXD8qfOGBc",
-            "serverName": "neon-vertex-xvxfilea.expresshost.cloud",
-            "shortId": "78fa611930d67e86"
-          },
-          "security": "reality",
-          "xhttpSettings": {
-            "host": "",
-            "mode": "auto",
-            "path": "/975f700b1e"
-          }
-        },
-        "tag": "proxy-21"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "hyper-flux-boucv4x1.expresshost.cloud",
-              "port": 443,
-              "users": [
-                {
-                  "encryption": "none",
-                  "flow": "",
-                  "id": "256bd8e8-74bb-443f-a911-c49b5867c137"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "realitySettings": {
-            "fingerprint": "edge",
-            "publicKey": "jABReOIG_F9VYOR6E09XN7iaxqhlrxlbHg6-IcZ6GDY",
-            "serverName": "hyper-flux-boucv4x1.expresshost.cloud",
-            "shortId": "9e27f291c86719ea"
-          },
-          "security": "reality",
-          "xhttpSettings": {
-            "host": "",
-            "mode": "auto",
-            "path": "/d11d5f38b1"
-          }
-        },
-        "tag": "proxy-22"
-      },
-      {
         "protocol": "freedom",
         "tag": "direct"
       },
@@ -2724,36 +2558,6 @@
         "settings": {
           "vnext": [
             {
-              "address": "nl3.24lunar.ru",
-              "port": 443,
-              "users": [
-                {
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision",
-                  "id": "256bd8e8-74bb-443f-a911-c49b5867c137"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "realitySettings": {
-            "fingerprint": "qq",
-            "publicKey": "k_nUHnqDD9IQxugoncT9S4kEFpQSA91bOFbzjWB5yUU",
-            "serverName": "nl3.24lunar.ru",
-            "shortId": "1853743578c03816"
-          },
-          "security": "reality",
-          "tcpSettings": {}
-        },
-        "tag": "proxy-3"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
               "address": "nl5.24lunar.ru",
               "port": 443,
               "users": [
@@ -2777,7 +2581,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-4"
+        "tag": "proxy-3"
       },
       {
         "protocol": "vless",
@@ -2807,7 +2611,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-5"
+        "tag": "proxy-4"
       },
       {
         "protocol": "vless",
@@ -2837,7 +2641,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-6"
+        "tag": "proxy-5"
       },
       {
         "protocol": "freedom",
