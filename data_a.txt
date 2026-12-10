@@ -5042,7 +5042,7 @@
         "settings": {
           "vnext": [
             {
-              "address": "vk.24lunar.ru",
+              "address": "178.176.128.203",
               "port": 443,
               "users": [
                 {
@@ -5062,7 +5062,7 @@
               "h2"
             ],
             "enableSessionResumption": false,
-            "fingerprint": "edge",
+            "fingerprint": "firefox",
             "serverName": "vk.24lunar.ru"
           },
           "xhttpSettings": {
@@ -5113,7 +5113,7 @@
         "tag": "block"
       }
     ],
-    "remarks": "CDN  vk",
+    "remarks": "CDN yandex vk",
     "routing": {
       "domainStrategy": "IPIfNonMatch",
       "rules": [
