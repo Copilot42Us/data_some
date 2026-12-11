@@ -5094,7 +5094,7 @@
         "tag": "block"
       }
     ],
-    "remarks": "CDN yandex vk",
+    "remarks": "CDN vk",
     "routing": {
       "domainStrategy": "IPIfNonMatch",
       "rules": [
