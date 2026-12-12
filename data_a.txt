@@ -1246,36 +1246,6 @@
         "settings": {
           "vnext": [
             {
-              "address": "no8.24lunar.ru",
-              "port": 443,
-              "users": [
-                {
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision",
-                  "id": "256bd8e8-74bb-443f-a911-c49b5867c137"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "realitySettings": {
-            "fingerprint": "edge",
-            "publicKey": "geKfdO0S-1Nx2IyZChqoh1Q4jZYW76FdOiqhA2wCN2U",
-            "serverName": "no8.24lunar.ru",
-            "shortId": "b45d6c6dfe33f746"
-          },
-          "security": "reality",
-          "tcpSettings": {}
-        },
-        "tag": "proxy-40"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
               "address": "no5.24lunar.ru",
               "port": 443,
               "users": [
@@ -1299,7 +1269,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-41"
+        "tag": "proxy-40"
       },
       {
         "protocol": "vless",
@@ -1329,7 +1299,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-42"
+        "tag": "proxy-41"
       },
       {
         "protocol": "vless",
@@ -1359,7 +1329,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-43"
+        "tag": "proxy-42"
       },
       {
         "protocol": "vless",
@@ -1389,7 +1359,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-44"
+        "tag": "proxy-43"
       },
       {
         "protocol": "vless",
@@ -1419,7 +1389,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-45"
+        "tag": "proxy-44"
       },
       {
         "protocol": "vless",
@@ -3352,36 +3322,6 @@
         "settings": {
           "vnext": [
             {
-              "address": "no8.24lunar.ru",
-              "port": 443,
-              "users": [
-                {
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision",
-                  "id": "256bd8e8-74bb-443f-a911-c49b5867c137"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "realitySettings": {
-            "fingerprint": "edge",
-            "publicKey": "geKfdO0S-1Nx2IyZChqoh1Q4jZYW76FdOiqhA2wCN2U",
-            "serverName": "no8.24lunar.ru",
-            "shortId": "b45d6c6dfe33f746"
-          },
-          "security": "reality",
-          "tcpSettings": {}
-        },
-        "tag": "proxy-6"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
               "address": "no5.24lunar.ru",
               "port": 443,
               "users": [
@@ -3405,7 +3345,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-7"
+        "tag": "proxy-6"
       },
       {
         "protocol": "vless",
@@ -3435,7 +3375,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-8"
+        "tag": "proxy-7"
       },
       {
         "protocol": "vless",
@@ -3465,7 +3405,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-9"
+        "tag": "proxy-8"
       },
       {
         "protocol": "vless",
@@ -3495,7 +3435,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-10"
+        "tag": "proxy-9"
       },
       {
         "protocol": "freedom",
@@ -3672,37 +3612,6 @@
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "2.26.254.49",
-          "port": 443,
-          "version": 2
-        },
-        "streamSettings": {
-          "finalmask": {
-            "quicParams": {
-              "congestion": "bbr",
-              "debug": false
-            }
-          },
-          "hysteriaSettings": {
-            "auth": "256bd8e8-74bb-443f-a911-c49b5867c137",
-            "version": 2
-          },
-          "network": "hysteria",
-          "security": "tls",
-          "tlsSettings": {
-            "alpn": [
-              "h3"
-            ],
-            "enableSessionResumption": false,
-            "fingerprint": "edge",
-            "serverName": "no8.24lunar.ru"
-          }
-        },
-        "tag": "proxy-2"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
           "address": "2.26.254.41",
           "port": 443,
           "version": 2
@@ -3729,7 +3638,7 @@
             "serverName": "no5.24lunar.ru"
           }
         },
-        "tag": "proxy-3"
+        "tag": "proxy-2"
       },
       {
         "protocol": "freedom",
