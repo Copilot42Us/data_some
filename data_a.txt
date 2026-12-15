@@ -990,74 +990,6 @@
         "settings": {
           "vnext": [
             {
-              "address": "neon-vertex-xvxfilea.expresshost.cloud",
-              "port": 443,
-              "users": [
-                {
-                  "encryption": "none",
-                  "flow": "",
-                  "id": "256bd8e8-74bb-443f-a911-c49b5867c137"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "realitySettings": {
-            "fingerprint": "qq",
-            "publicKey": "eQe3J8oUrFaMD6c3Cv092xgxrrEaQeSEykXD8qfOGBc",
-            "serverName": "neon-vertex-xvxfilea.expresshost.cloud",
-            "shortId": "78fa611930d67e86"
-          },
-          "security": "reality",
-          "xhttpSettings": {
-            "host": "",
-            "mode": "auto",
-            "path": "/975f700b1e"
-          }
-        },
-        "tag": "proxy-32"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "hyper-flux-boucv4x1.expresshost.cloud",
-              "port": 443,
-              "users": [
-                {
-                  "encryption": "none",
-                  "flow": "",
-                  "id": "256bd8e8-74bb-443f-a911-c49b5867c137"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "realitySettings": {
-            "fingerprint": "edge",
-            "publicKey": "jABReOIG_F9VYOR6E09XN7iaxqhlrxlbHg6-IcZ6GDY",
-            "serverName": "hyper-flux-boucv4x1.expresshost.cloud",
-            "shortId": "9e27f291c86719ea"
-          },
-          "security": "reality",
-          "xhttpSettings": {
-            "host": "",
-            "mode": "auto",
-            "path": "/d11d5f38b1"
-          }
-        },
-        "tag": "proxy-33"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
               "address": "digital-vertex-hugev8ik.expresshost.cloud",
               "port": 443,
               "users": [
@@ -1081,7 +1013,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-34"
+        "tag": "proxy-32"
       },
       {
         "protocol": "vless",
@@ -1111,7 +1043,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-35"
+        "tag": "proxy-33"
       },
       {
         "protocol": "vless",
@@ -1145,7 +1077,7 @@
             "path": "/5d48f9998f"
           }
         },
-        "tag": "proxy-36"
+        "tag": "proxy-34"
       },
       {
         "protocol": "vless",
@@ -1179,7 +1111,7 @@
             "path": "/0b5855de0e"
           }
         },
-        "tag": "proxy-37"
+        "tag": "proxy-35"
       },
       {
         "protocol": "vless",
@@ -1209,7 +1141,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-38"
+        "tag": "proxy-36"
       },
       {
         "protocol": "vless",
@@ -2051,74 +1983,6 @@
         "settings": {
           "vnext": [
             {
-              "address": "neon-vertex-xvxfilea.expresshost.cloud",
-              "port": 443,
-              "users": [
-                {
-                  "encryption": "none",
-                  "flow": "",
-                  "id": "256bd8e8-74bb-443f-a911-c49b5867c137"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "realitySettings": {
-            "fingerprint": "qq",
-            "publicKey": "eQe3J8oUrFaMD6c3Cv092xgxrrEaQeSEykXD8qfOGBc",
-            "serverName": "neon-vertex-xvxfilea.expresshost.cloud",
-            "shortId": "78fa611930d67e86"
-          },
-          "security": "reality",
-          "xhttpSettings": {
-            "host": "",
-            "mode": "auto",
-            "path": "/975f700b1e"
-          }
-        },
-        "tag": "proxy-20"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "hyper-flux-boucv4x1.expresshost.cloud",
-              "port": 443,
-              "users": [
-                {
-                  "encryption": "none",
-                  "flow": "",
-                  "id": "256bd8e8-74bb-443f-a911-c49b5867c137"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "realitySettings": {
-            "fingerprint": "edge",
-            "publicKey": "jABReOIG_F9VYOR6E09XN7iaxqhlrxlbHg6-IcZ6GDY",
-            "serverName": "hyper-flux-boucv4x1.expresshost.cloud",
-            "shortId": "9e27f291c86719ea"
-          },
-          "security": "reality",
-          "xhttpSettings": {
-            "host": "",
-            "mode": "auto",
-            "path": "/d11d5f38b1"
-          }
-        },
-        "tag": "proxy-21"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
               "address": "digital-vertex-hugev8ik.expresshost.cloud",
               "port": 443,
               "users": [
@@ -2142,7 +2006,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-22"
+        "tag": "proxy-20"
       },
       {
         "protocol": "vless",
@@ -2172,7 +2036,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-23"
+        "tag": "proxy-21"
       },
       {
         "protocol": "vless",
@@ -2206,7 +2070,7 @@
             "path": "/5d48f9998f"
           }
         },
-        "tag": "proxy-24"
+        "tag": "proxy-22"
       },
       {
         "protocol": "vless",
@@ -2240,7 +2104,7 @@
             "path": "/0b5855de0e"
           }
         },
-        "tag": "proxy-25"
+        "tag": "proxy-23"
       },
       {
         "protocol": "vless",
@@ -2270,7 +2134,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-26"
+        "tag": "proxy-24"
       },
       {
         "protocol": "freedom",
@@ -2416,68 +2280,6 @@
       {
         "protocol": "hysteria",
         "settings": {
-          "address": "135.126.21.128",
-          "port": 443,
-          "version": 2
-        },
-        "streamSettings": {
-          "finalmask": {
-            "quicParams": {
-              "congestion": "bbr",
-              "debug": false
-            }
-          },
-          "hysteriaSettings": {
-            "auth": "256bd8e8-74bb-443f-a911-c49b5867c137",
-            "version": 2
-          },
-          "network": "hysteria",
-          "security": "tls",
-          "tlsSettings": {
-            "alpn": [
-              "h3"
-            ],
-            "enableSessionResumption": false,
-            "fingerprint": "edge",
-            "serverName": "neon-vertex-xvxfilea.expresshost.cloud"
-          }
-        },
-        "tag": "proxy"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
-          "address": "187.7.206.188",
-          "port": 443,
-          "version": 2
-        },
-        "streamSettings": {
-          "finalmask": {
-            "quicParams": {
-              "congestion": "bbr",
-              "debug": false
-            }
-          },
-          "hysteriaSettings": {
-            "auth": "256bd8e8-74bb-443f-a911-c49b5867c137",
-            "version": 2
-          },
-          "network": "hysteria",
-          "security": "tls",
-          "tlsSettings": {
-            "alpn": [
-              "h3"
-            ],
-            "enableSessionResumption": false,
-            "fingerprint": "qq",
-            "serverName": "hyper-flux-boucv4x1.expresshost.cloud"
-          }
-        },
-        "tag": "proxy-2"
-      },
-      {
-        "protocol": "hysteria",
-        "settings": {
           "address": "153.52.138.53",
           "port": 443,
           "version": 2
@@ -2504,7 +2306,7 @@
             "serverName": "digital-vertex-hugev8ik.expresshost.cloud"
           }
         },
-        "tag": "proxy-3"
+        "tag": "proxy"
       },
       {
         "protocol": "hysteria",
@@ -2535,7 +2337,7 @@
             "serverName": "bold-ocean-fivj6yvz.expresshost.cloud"
           }
         },
-        "tag": "proxy-4"
+        "tag": "proxy-2"
       },
       {
         "protocol": "hysteria",
@@ -2566,7 +2368,7 @@
             "serverName": "wild-orbit-qwoeyuw1.expresshost.cloud"
           }
         },
-        "tag": "proxy-5"
+        "tag": "proxy-3"
       },
       {
         "protocol": "hysteria",
@@ -2597,7 +2399,7 @@
             "serverName": "vortex-nova-pugcfvac.expresshost.cloud"
           }
         },
-        "tag": "proxy-6"
+        "tag": "proxy-4"
       },
       {
         "protocol": "hysteria",
@@ -2628,7 +2430,7 @@
             "serverName": "chrome-ocean-zepbgwal.expresshost.cloud"
           }
         },
-        "tag": "proxy-7"
+        "tag": "proxy-5"
       },
       {
         "protocol": "freedom",
@@ -2776,74 +2578,6 @@
         "settings": {
           "vnext": [
             {
-              "address": "neon-vertex-xvxfilea.expresshost.cloud",
-              "port": 443,
-              "users": [
-                {
-                  "encryption": "none",
-                  "flow": "",
-                  "id": "256bd8e8-74bb-443f-a911-c49b5867c137"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "realitySettings": {
-            "fingerprint": "qq",
-            "publicKey": "eQe3J8oUrFaMD6c3Cv092xgxrrEaQeSEykXD8qfOGBc",
-            "serverName": "neon-vertex-xvxfilea.expresshost.cloud",
-            "shortId": "78fa611930d67e86"
-          },
-          "security": "reality",
-          "xhttpSettings": {
-            "host": "",
-            "mode": "auto",
-            "path": "/975f700b1e"
-          }
-        },
-        "tag": "proxy"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "hyper-flux-boucv4x1.expresshost.cloud",
-              "port": 443,
-              "users": [
-                {
-                  "encryption": "none",
-                  "flow": "",
-                  "id": "256bd8e8-74bb-443f-a911-c49b5867c137"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "realitySettings": {
-            "fingerprint": "edge",
-            "publicKey": "jABReOIG_F9VYOR6E09XN7iaxqhlrxlbHg6-IcZ6GDY",
-            "serverName": "hyper-flux-boucv4x1.expresshost.cloud",
-            "shortId": "9e27f291c86719ea"
-          },
-          "security": "reality",
-          "xhttpSettings": {
-            "host": "",
-            "mode": "auto",
-            "path": "/d11d5f38b1"
-          }
-        },
-        "tag": "proxy-2"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
               "address": "wild-orbit-qwoeyuw1.expresshost.cloud",
               "port": 443,
               "users": [
@@ -2871,7 +2605,7 @@
             "path": "/5d48f9998f"
           }
         },
-        "tag": "proxy-3"
+        "tag": "proxy"
       },
       {
         "protocol": "vless",
@@ -2905,7 +2639,7 @@
             "path": "/0b5855de0e"
           }
         },
-        "tag": "proxy-4"
+        "tag": "proxy-2"
       },
       {
         "protocol": "freedom",
