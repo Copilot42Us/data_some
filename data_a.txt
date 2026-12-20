@@ -300,36 +300,6 @@
         "settings": {
           "vnext": [
             {
-              "address": "alpha-blade-bejgneau.expresshost.cloud",
-              "port": 443,
-              "users": [
-                {
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision",
-                  "id": "256bd8e8-74bb-443f-a911-c49b5867c137"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "realitySettings": {
-            "fingerprint": "edge",
-            "publicKey": "m_HK5cNNWWIXecSnk6KdntyjrJ9of1Pq59j9-IF4M2w",
-            "serverName": "alpha-blade-bejgneau.expresshost.cloud",
-            "shortId": "1cf8c8d9b6c9d7ca"
-          },
-          "security": "reality",
-          "tcpSettings": {}
-        },
-        "tag": "proxy-9"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
               "address": "shadow-star-nw7tofqb.expresshost.cloud",
               "port": 443,
               "users": [
@@ -353,7 +323,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-10"
+        "tag": "proxy-9"
       },
       {
         "protocol": "vless",
@@ -383,7 +353,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-11"
+        "tag": "proxy-10"
       },
       {
         "protocol": "vless",
@@ -413,7 +383,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-12"
+        "tag": "proxy-11"
       },
       {
         "protocol": "vless",
@@ -443,7 +413,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-13"
+        "tag": "proxy-12"
       },
       {
         "protocol": "vless",
@@ -473,7 +443,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-14"
+        "tag": "proxy-13"
       },
       {
         "protocol": "vless",
@@ -503,37 +473,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-15"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "swift-aura-g90db1yl.expresshost.cloud",
-              "port": 443,
-              "users": [
-                {
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision",
-                  "id": "256bd8e8-74bb-443f-a911-c49b5867c137"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "realitySettings": {
-            "fingerprint": "qq",
-            "publicKey": "-i0rrphM8EyvTObR2kBZBqPZuRSI09129ui5ZWNd1Hs",
-            "serverName": "swift-aura-g90db1yl.expresshost.cloud",
-            "shortId": "1f73f6f4ac683944"
-          },
-          "security": "reality",
-          "tcpSettings": {}
-        },
-        "tag": "proxy-16"
+        "tag": "proxy-14"
       },
       {
         "protocol": "vless",
@@ -563,7 +503,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-17"
+        "tag": "proxy-15"
       },
       {
         "protocol": "vless",
@@ -593,7 +533,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-18"
+        "tag": "proxy-16"
       },
       {
         "protocol": "vless",
@@ -623,7 +563,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-19"
+        "tag": "proxy-17"
       },
       {
         "protocol": "vless",
@@ -653,7 +593,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-20"
+        "tag": "proxy-18"
       },
       {
         "protocol": "vless",
@@ -683,7 +623,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-21"
+        "tag": "proxy-19"
       },
       {
         "protocol": "vless",
@@ -713,7 +653,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-22"
+        "tag": "proxy-20"
       },
       {
         "protocol": "vless",
@@ -743,7 +683,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-23"
+        "tag": "proxy-21"
       },
       {
         "protocol": "vless",
@@ -773,7 +713,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-24"
+        "tag": "proxy-22"
       },
       {
         "protocol": "vless",
@@ -803,7 +743,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-25"
+        "tag": "proxy-23"
       },
       {
         "protocol": "vless",
@@ -833,7 +773,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-26"
+        "tag": "proxy-24"
       },
       {
         "protocol": "vless",
@@ -863,7 +803,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-27"
+        "tag": "proxy-25"
       },
       {
         "protocol": "vless",
@@ -893,7 +833,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-28"
+        "tag": "proxy-26"
       },
       {
         "protocol": "vless",
@@ -923,7 +863,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-29"
+        "tag": "proxy-27"
       },
       {
         "protocol": "vless",
@@ -953,7 +893,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-30"
+        "tag": "proxy-28"
       },
       {
         "protocol": "vless",
@@ -983,7 +923,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-31"
+        "tag": "proxy-29"
       },
       {
         "protocol": "vless",
@@ -1013,7 +953,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-32"
+        "tag": "proxy-30"
       },
       {
         "protocol": "vless",
@@ -1047,7 +987,7 @@
             "path": "/5d48f9998f"
           }
         },
-        "tag": "proxy-33"
+        "tag": "proxy-31"
       },
       {
         "protocol": "vless",
@@ -1081,7 +1021,7 @@
             "path": "/0b5855de0e"
           }
         },
-        "tag": "proxy-34"
+        "tag": "proxy-32"
       },
       {
         "protocol": "vless",
@@ -1111,7 +1051,41 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-35"
+        "tag": "proxy-33"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "swift-aura-g90db1yl.expresshost.cloud",
+              "port": 443,
+              "users": [
+                {
+                  "encryption": "none",
+                  "flow": "",
+                  "id": "256bd8e8-74bb-443f-a911-c49b5867c137"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "xhttp",
+          "realitySettings": {
+            "fingerprint": "qq",
+            "publicKey": "07OQJhpNnjX4zjiINul3ZFoFfggXCi8_ruXxbmriXXE",
+            "serverName": "swift-aura-g90db1yl.expresshost.cloud",
+            "shortId": "7d1a3a2e57783e9c"
+          },
+          "security": "reality",
+          "xhttpSettings": {
+            "host": "",
+            "mode": "auto",
+            "path": "/470227082a"
+          }
+        },
+        "tag": "proxy-34"
       },
       {
         "protocol": "vless",
@@ -1533,36 +1507,6 @@
         "settings": {
           "vnext": [
             {
-              "address": "alpha-blade-bejgneau.expresshost.cloud",
-              "port": 443,
-              "users": [
-                {
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision",
-                  "id": "256bd8e8-74bb-443f-a911-c49b5867c137"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "realitySettings": {
-            "fingerprint": "edge",
-            "publicKey": "m_HK5cNNWWIXecSnk6KdntyjrJ9of1Pq59j9-IF4M2w",
-            "serverName": "alpha-blade-bejgneau.expresshost.cloud",
-            "shortId": "1cf8c8d9b6c9d7ca"
-          },
-          "security": "reality",
-          "tcpSettings": {}
-        },
-        "tag": "proxy-6"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
               "address": "shadow-star-nw7tofqb.expresshost.cloud",
               "port": 443,
               "users": [
@@ -1586,7 +1530,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-7"
+        "tag": "proxy-6"
       },
       {
         "protocol": "vless",
@@ -1616,7 +1560,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-8"
+        "tag": "proxy-7"
       },
       {
         "protocol": "vless",
@@ -1646,7 +1590,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-9"
+        "tag": "proxy-8"
       },
       {
         "protocol": "vless",
@@ -1676,7 +1620,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-10"
+        "tag": "proxy-9"
       },
       {
         "protocol": "vless",
@@ -1706,7 +1650,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-11"
+        "tag": "proxy-10"
       },
       {
         "protocol": "vless",
@@ -1736,7 +1680,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-12"
+        "tag": "proxy-11"
       },
       {
         "protocol": "vless",
@@ -1766,7 +1710,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-13"
+        "tag": "proxy-12"
       },
       {
         "protocol": "vless",
@@ -1796,7 +1740,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-14"
+        "tag": "proxy-13"
       },
       {
         "protocol": "vless",
@@ -1826,7 +1770,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-15"
+        "tag": "proxy-14"
       },
       {
         "protocol": "vless",
@@ -1856,7 +1800,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-16"
+        "tag": "proxy-15"
       },
       {
         "protocol": "vless",
@@ -1886,7 +1830,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-17"
+        "tag": "proxy-16"
       },
       {
         "protocol": "vless",
@@ -1916,7 +1860,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-18"
+        "tag": "proxy-17"
       },
       {
         "protocol": "vless",
@@ -1946,7 +1890,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-19"
+        "tag": "proxy-18"
       },
       {
         "protocol": "vless",
@@ -1976,7 +1920,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-20"
+        "tag": "proxy-19"
       },
       {
         "protocol": "vless",
@@ -2006,7 +1950,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-21"
+        "tag": "proxy-20"
       },
       {
         "protocol": "vless",
@@ -2040,7 +1984,7 @@
             "path": "/5d48f9998f"
           }
         },
-        "tag": "proxy-22"
+        "tag": "proxy-21"
       },
       {
         "protocol": "vless",
@@ -2074,7 +2018,7 @@
             "path": "/0b5855de0e"
           }
         },
-        "tag": "proxy-23"
+        "tag": "proxy-22"
       },
       {
         "protocol": "vless",
@@ -2103,6 +2047,40 @@
           },
           "security": "reality",
           "tcpSettings": {}
+        },
+        "tag": "proxy-23"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "swift-aura-g90db1yl.expresshost.cloud",
+              "port": 443,
+              "users": [
+                {
+                  "encryption": "none",
+                  "flow": "",
+                  "id": "256bd8e8-74bb-443f-a911-c49b5867c137"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "xhttp",
+          "realitySettings": {
+            "fingerprint": "qq",
+            "publicKey": "07OQJhpNnjX4zjiINul3ZFoFfggXCi8_ruXxbmriXXE",
+            "serverName": "swift-aura-g90db1yl.expresshost.cloud",
+            "shortId": "7d1a3a2e57783e9c"
+          },
+          "security": "reality",
+          "xhttpSettings": {
+            "host": "",
+            "mode": "auto",
+            "path": "/470227082a"
+          }
         },
         "tag": "proxy-24"
       },
@@ -3018,36 +2996,6 @@
         "settings": {
           "vnext": [
             {
-              "address": "swift-aura-g90db1yl.expresshost.cloud",
-              "port": 443,
-              "users": [
-                {
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision",
-                  "id": "256bd8e8-74bb-443f-a911-c49b5867c137"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "realitySettings": {
-            "fingerprint": "qq",
-            "publicKey": "-i0rrphM8EyvTObR2kBZBqPZuRSI09129ui5ZWNd1Hs",
-            "serverName": "swift-aura-g90db1yl.expresshost.cloud",
-            "shortId": "1f73f6f4ac683944"
-          },
-          "security": "reality",
-          "tcpSettings": {}
-        },
-        "tag": "proxy"
-      },
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
               "address": "hyper-spark-caw5ednw.expresshost.cloud",
               "port": 443,
               "users": [
@@ -3071,7 +3019,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-2"
+        "tag": "proxy"
       },
       {
         "protocol": "vless",
@@ -3101,7 +3049,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-3"
+        "tag": "proxy-2"
       },
       {
         "protocol": "vless",
@@ -3131,7 +3079,7 @@
           "security": "reality",
           "tcpSettings": {}
         },
-        "tag": "proxy-4"
+        "tag": "proxy-3"
       },
       {
         "protocol": "freedom",
@@ -3282,12 +3230,12 @@
         "settings": {
           "vnext": [
             {
-              "address": "chrome-orbit-hoioja3w.expresshost.cloud",
+              "address": "swift-aura-g90db1yl.expresshost.cloud",
               "port": 443,
               "users": [
                 {
                   "encryption": "none",
-                  "flow": "xtls-rprx-vision",
+                  "flow": "",
                   "id": "256bd8e8-74bb-443f-a911-c49b5867c137"
                 }
               ]
@@ -3295,15 +3243,19 @@
           ]
         },
         "streamSettings": {
-          "network": "tcp",
+          "network": "xhttp",
           "realitySettings": {
-            "fingerprint": "edge",
-            "publicKey": "sszq2FKbuvm9DXq9wE5ELKGdzIY8BlxcG1XQECAnIio",
-            "serverName": "chrome-orbit-hoioja3w.expresshost.cloud",
-            "shortId": "4a6b551c6f7297a9"
+            "fingerprint": "qq",
+            "publicKey": "07OQJhpNnjX4zjiINul3ZFoFfggXCi8_ruXxbmriXXE",
+            "serverName": "swift-aura-g90db1yl.expresshost.cloud",
+            "shortId": "7d1a3a2e57783e9c"
           },
           "security": "reality",
-          "tcpSettings": {}
+          "xhttpSettings": {
+            "host": "",
+            "mode": "auto",
+            "path": "/470227082a"
+          }
         },
         "tag": "proxy"
       },
