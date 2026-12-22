@@ -3409,7 +3409,7 @@
             ],
             "enableSessionResumption": false,
             "fingerprint": "edge",
-            "serverName": "ya2.24lunar.ru"
+            "serverName": "ya.24lunar.ru"
           },
           "xhttpSettings": {
             "extra": {
@@ -3443,9 +3443,9 @@
                 "maxConcurrency": "8-16"
               }
             },
-            "host": "ya2.24lunar.ru",
+            "host": "ya.24lunar.ru",
             "mode": "packet-up",
-            "path": "/content/sec.mp4"
+            "path": "/api/v4/media/session/poll"
           }
         },
         "tag": "proxy"
@@ -3459,7 +3459,7 @@
         "tag": "block"
       }
     ],
-    "remarks": "🇵🇱 Польша  | LTE Обход  NEW",
+    "remarks": "🇳🇱  Нидерланды  | LTE Обход  NEW",
     "routing": {
       "domainStrategy": "IPIfNonMatch",
       "rules": [
@@ -3583,7 +3583,7 @@
             ],
             "enableSessionResumption": false,
             "fingerprint": "edge",
-            "serverName": "ya.24lunar.ru"
+            "serverName": "ya2.24lunar.ru"
           },
           "xhttpSettings": {
             "extra": {
@@ -3617,9 +3617,9 @@
                 "maxConcurrency": "8-16"
               }
             },
-            "host": "ya.24lunar.ru",
+            "host": "ya2.24lunar.ru",
             "mode": "packet-up",
-            "path": "/api/v4/media/session/poll"
+            "path": "/content/sec.mp4"
           }
         },
         "tag": "proxy"
@@ -3633,7 +3633,7 @@
         "tag": "block"
       }
     ],
-    "remarks": "🇳🇱  Нидерланды  | LTE Обход  NEW",
+    "remarks": "🇳🇱  Нидерланды | LTE Обход  №2",
     "routing": {
       "domainStrategy": "IPIfNonMatch",
       "rules": [
