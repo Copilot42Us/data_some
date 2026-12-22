@@ -1092,12 +1092,12 @@
         "settings": {
           "vnext": [
             {
-              "address": "sbp.24lunar.ru",
+              "address": "swift-aura-g90db1yl.expresshost.cloud",
               "port": 443,
               "users": [
                 {
                   "encryption": "none",
-                  "flow": "xtls-rprx-vision",
+                  "flow": "",
                   "id": "256bd8e8-74bb-443f-a911-c49b5867c137"
                 }
               ]
@@ -1105,50 +1105,27 @@
           ]
         },
         "streamSettings": {
-          "network": "tcp",
+          "network": "xhttp",
           "realitySettings": {
-            "fingerprint": "edge",
-            "publicKey": "p30m3WSWsD1jXu7YXMWtz-VRS93l6DlSO_53WA7eMmg",
-            "serverName": "sbp.24lunar.ru",
-            "shortId": "cd96a84ee61c103c"
+            "fingerprint": "qq",
+            "publicKey": "07OQJhpNnjX4zjiINul3ZFoFfggXCi8_ruXxbmriXXE",
+            "serverName": "swift-aura-g90db1yl.expresshost.cloud",
+            "shortId": "7d1a3a2e57783e9c"
           },
           "security": "reality",
-          "tcpSettings": {}
+          "xhttpSettings": {
+            "host": "",
+            "mode": "auto",
+            "path": "/470227082a"
+          }
         },
         "tag": "ruyt"
       },
       {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "bs1.24lunar.ru",
-              "port": 440,
-              "users": [
-                {
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision",
-                  "id": "256bd8e8-74bb-443f-a911-c49b5867c137"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "realitySettings": {
-            "fingerprint": "edge",
-            "publicKey": "8XuR5eYUYkMPryMPKjEls8e9yS9LlI4VI2zKyZsFwjI",
-            "serverName": "bs1.24lunar.ru",
-            "shortId": "42cf576e66ebbde0"
-          },
-          "security": "reality",
-          "tcpSettings": {}
-        },
-        "tag": "ruyt-2"
-      },
-      {
         "protocol": "freedom",
+        "settings": {
+          "domainStrategy": "UseIPv4"
+        },
         "tag": "direct"
       },
       {
@@ -2086,6 +2063,9 @@
       },
       {
         "protocol": "freedom",
+        "settings": {
+          "domainStrategy": "UseIPv4"
+        },
         "tag": "direct"
       },
       {
@@ -2382,6 +2362,9 @@
       },
       {
         "protocol": "freedom",
+        "settings": {
+          "domainStrategy": "UseIPv4"
+        },
         "tag": "direct"
       },
       {
@@ -2591,6 +2574,9 @@
       },
       {
         "protocol": "freedom",
+        "settings": {
+          "domainStrategy": "UseIPv4"
+        },
         "tag": "direct"
       },
       {
@@ -2852,6 +2838,9 @@
       },
       {
         "protocol": "freedom",
+        "settings": {
+          "domainStrategy": "UseIPv4"
+        },
         "tag": "direct"
       },
       {
@@ -3083,6 +3072,9 @@
       },
       {
         "protocol": "freedom",
+        "settings": {
+          "domainStrategy": "UseIPv4"
+        },
         "tag": "direct"
       },
       {
@@ -3261,6 +3253,9 @@
       },
       {
         "protocol": "freedom",
+        "settings": {
+          "domainStrategy": "UseIPv4"
+        },
         "tag": "direct"
       },
       {
