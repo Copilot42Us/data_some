@@ -1013,7 +1013,7 @@
         "tag": "block"
       }
     ],
-    "remarks": "🇪🇺🚀Супер быстрый ⚡БЕЗ РЕКЛАМЫ",
+    "remarks": "🇪🇺🚀Супер быстрый ⚡",
     "routing": {
       "balancers": [
         {
@@ -1985,7 +1985,7 @@
         "streamSettings": {
           "network": "xhttp",
           "realitySettings": {
-            "fingerprint": "qq",
+            "fingerprint": "edge",
             "publicKey": "3sTedPIoOg5hHaVS9wkEmSX9yYcoO2U2_T6llbGrxVM",
             "serverName": "u11.24lunar.ru",
             "shortId": "edf551430ef06de5"
@@ -1998,6 +1998,70 @@
           }
         },
         "tag": "proxy"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "u13.24lunar.ru",
+              "port": 443,
+              "users": [
+                {
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision",
+                  "id": "256bd8e8-74bb-443f-a911-c49b5867c137"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "realitySettings": {
+            "fingerprint": "qq",
+            "publicKey": "FpU9T-ov5KPTmiIonqlDnZLe5j4BKaWu9V-t5_umh1U",
+            "serverName": "u13.24lunar.ru",
+            "shortId": "3cee4500df3e523b"
+          },
+          "security": "reality",
+          "tcpSettings": {}
+        },
+        "tag": "proxy-2"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "u13.24lunar.ru",
+              "port": 2053,
+              "users": [
+                {
+                  "encryption": "none",
+                  "flow": "",
+                  "id": "256bd8e8-74bb-443f-a911-c49b5867c137"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "xhttp",
+          "realitySettings": {
+            "fingerprint": "qq",
+            "publicKey": "jD0FOjIq6nk-KC17VVWaX-w-Vyyi9RL4rS927LMAJyQ",
+            "serverName": "u13.24lunar.ru",
+            "shortId": "7bf194a7e37aa56f"
+          },
+          "security": "reality",
+          "xhttpSettings": {
+            "host": "",
+            "mode": "auto",
+            "path": "/92310b42fb"
+          }
+        },
+        "tag": "proxy-3"
       },
       {
         "protocol": "freedom",
@@ -2530,7 +2594,7 @@
         "streamSettings": {
           "network": "xhttp",
           "realitySettings": {
-            "fingerprint": "qq",
+            "fingerprint": "edge",
             "publicKey": "3sTedPIoOg5hHaVS9wkEmSX9yYcoO2U2_T6llbGrxVM",
             "serverName": "u11.24lunar.ru",
             "shortId": "edf551430ef06de5"
