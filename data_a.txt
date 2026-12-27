@@ -4491,6 +4491,22 @@
       "rules": [
         {
           "domain": [
+            "domain:holadns.com",
+            "domain:packetsdk.io",
+            "domain:example.com"
+          ],
+          "outboundTag": "block",
+          "type": "field"
+        },
+        {
+          "ip": [
+            "178.162.202.96/32"
+          ],
+          "outboundTag": "block",
+          "type": "field"
+        },
+        {
+          "domain": [
             "domain:max.ru",
             "domain:*.max.ru",
             "domain:vk.com",
@@ -4665,145 +4681,20 @@
       "rules": [
         {
           "domain": [
-            "domain:max.ru",
-            "domain:*.max.ru",
-            "domain:vk.com",
-            "domain:*.vk.com",
-            "domain:vkvideo.ru",
-            "domain:*.vkvideo.ru",
-            "domain:vkuser.net",
-            "domain:*.vkuser.net"
-          ],
-          "outboundTag": "direct",
-          "type": "field"
-        },
-        {
-          "ip": [
-            "geoip:ru"
-          ],
-          "outboundTag": "direct",
-          "type": "field"
-        },
-        {
-          "domain": [
-            "geosite:category-ru"
-          ],
-          "outboundTag": "direct",
-          "type": "field"
-        },
-        {
-          "ip": [
-            "geoip:private"
+            "domain:holadns.com",
+            "domain:packetsdk.io",
+            "domain:example.com"
           ],
           "outboundTag": "block",
           "type": "field"
         },
         {
-          "domain": [
-            "geosite:private"
+          "ip": [
+            "178.162.202.96/32"
           ],
           "outboundTag": "block",
           "type": "field"
         },
-        {
-          "outboundTag": "direct",
-          "protocol": [
-            "bittorrent"
-          ],
-          "type": "field"
-        }
-      ]
-    }
-  },
-  {
-    "dns": {
-      "queryStrategy": "UseIPv4",
-      "servers": [
-        "1.1.1.1",
-        "1.0.0.1"
-      ]
-    },
-    "inbounds": [
-      {
-        "listen": "127.0.0.1",
-        "port": 10808,
-        "protocol": "socks",
-        "settings": {
-          "udp": true
-        },
-        "sniffing": {
-          "destOverride": [
-            "http",
-            "tls",
-            "quic"
-          ],
-          "enabled": true
-        },
-        "tag": "socks"
-      },
-      {
-        "listen": "127.0.0.1",
-        "port": 10809,
-        "protocol": "http",
-        "sniffing": {
-          "destOverride": [
-            "http",
-            "tls",
-            "quic"
-          ],
-          "enabled": true
-        },
-        "tag": "http"
-      }
-    ],
-    "outbounds": [
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "vortex-nova-pugcfvac.expresshost.cloud",
-              "port": 443,
-              "users": [
-                {
-                  "encryption": "none",
-                  "flow": "",
-                  "id": "256bd8e8-74bb-443f-a911-c49b5867c137"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "realitySettings": {
-            "fingerprint": "edge",
-            "publicKey": "QeCkLCgZmQbFwgVpXTPSrYUWbrDTJ2XVAON6oXogsVI",
-            "serverName": "vortex-nova-pugcfvac.expresshost.cloud",
-            "shortId": "6cde0b2a3dbed5fb"
-          },
-          "security": "reality",
-          "xhttpSettings": {
-            "host": "",
-            "mode": "auto",
-            "path": "/0b5855de0e"
-          }
-        },
-        "tag": "proxy"
-      },
-      {
-        "protocol": "freedom",
-        "tag": "direct"
-      },
-      {
-        "protocol": "blackhole",
-        "tag": "block"
-      }
-    ],
-    "remarks": "🇩🇪 h8.",
-    "routing": {
-      "domainStrategy": "IPIfNonMatch",
-      "rules": [
         {
           "domain": [
             "domain:max.ru",
