@@ -1182,6 +1182,36 @@
         "settings": {
           "vnext": [
             {
+              "address": "frozen-blast-7okk6ytl.expresshost.cloud",
+              "port": 440,
+              "users": [
+                {
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision",
+                  "id": "256bd8e8-74bb-443f-a911-c49b5867c137"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "realitySettings": {
+            "fingerprint": "qq",
+            "publicKey": "d0sGs7K-S9FPaNpVMZKnTaIMwhEh_rd96iafBuV8I3Q",
+            "serverName": "frozen-blast-7okk6ytl.expresshost.cloud",
+            "shortId": "3367ad14f08024b4"
+          },
+          "security": "reality",
+          "tcpSettings": {}
+        },
+        "tag": "proxy-38"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
               "address": "swift-aura-g90db1yl.expresshost.cloud",
               "port": 443,
               "users": [
@@ -1807,6 +1837,37 @@
         "tag": "proxy-12"
       },
       {
+        "protocol": "hysteria",
+        "settings": {
+          "address": "31.59.143.152",
+          "port": 443,
+          "version": 2
+        },
+        "streamSettings": {
+          "finalmask": {
+            "quicParams": {
+              "congestion": "bbr",
+              "debug": false
+            }
+          },
+          "hysteriaSettings": {
+            "auth": "256bd8e8-74bb-443f-a911-c49b5867c137",
+            "version": 2
+          },
+          "network": "hysteria",
+          "security": "tls",
+          "tlsSettings": {
+            "alpn": [
+              "h3"
+            ],
+            "enableSessionResumption": false,
+            "fingerprint": "chrome",
+            "serverName": "frozen-blast-7okk6ytl.expresshost.cloud"
+          }
+        },
+        "tag": "proxy-13"
+      },
+      {
         "protocol": "freedom",
         "settings": {
           "domainStrategy": "UseIPv4"
@@ -2304,6 +2365,40 @@
           }
         },
         "tag": "proxy-10"
+      },
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "31.59.143.152",
+              "port": 4443,
+              "users": [
+                {
+                  "encryption": "none",
+                  "flow": "",
+                  "id": "256bd8e8-74bb-443f-a911-c49b5867c137"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "xhttp",
+          "realitySettings": {
+            "fingerprint": "qq",
+            "publicKey": "oNLFFbfZngewGLExI3kZK_DZlPtOoqTL08YjSFnhkCc",
+            "serverName": "frozen-blast-7okk6ytl.expresshost.cloud",
+            "shortId": "ce4ef2df63218837"
+          },
+          "security": "reality",
+          "xhttpSettings": {
+            "host": "",
+            "mode": "auto",
+            "path": "/2f541082cb"
+          }
+        },
+        "tag": "proxy-11"
       },
       {
         "protocol": "freedom",
@@ -4072,6 +4167,36 @@
         "tag": "proxy-3"
       },
       {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "frozen-blast-7okk6ytl.expresshost.cloud",
+              "port": 440,
+              "users": [
+                {
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision",
+                  "id": "256bd8e8-74bb-443f-a911-c49b5867c137"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "realitySettings": {
+            "fingerprint": "qq",
+            "publicKey": "d0sGs7K-S9FPaNpVMZKnTaIMwhEh_rd96iafBuV8I3Q",
+            "serverName": "frozen-blast-7okk6ytl.expresshost.cloud",
+            "shortId": "3367ad14f08024b4"
+          },
+          "security": "reality",
+          "tcpSettings": {}
+        },
+        "tag": "proxy-4"
+      },
+      {
         "protocol": "freedom",
         "settings": {
           "domainStrategy": "UseIPv4"
@@ -4676,6 +4801,159 @@
       }
     ],
     "remarks": "🇳🇱  Нидерланды | LTE Обход  №2",
+    "routing": {
+      "domainStrategy": "IPIfNonMatch",
+      "rules": [
+        {
+          "domain": [
+            "domain:holadns.com",
+            "domain:packetsdk.io",
+            "domain:example.com"
+          ],
+          "outboundTag": "block",
+          "type": "field"
+        },
+        {
+          "ip": [
+            "178.162.202.96/32"
+          ],
+          "outboundTag": "block",
+          "type": "field"
+        },
+        {
+          "domain": [
+            "domain:max.ru",
+            "domain:*.max.ru",
+            "domain:vk.com",
+            "domain:*.vk.com",
+            "domain:vkvideo.ru",
+            "domain:*.vkvideo.ru",
+            "domain:vkuser.net",
+            "domain:*.vkuser.net"
+          ],
+          "outboundTag": "direct",
+          "type": "field"
+        },
+        {
+          "ip": [
+            "geoip:ru"
+          ],
+          "outboundTag": "direct",
+          "type": "field"
+        },
+        {
+          "domain": [
+            "geosite:category-ru"
+          ],
+          "outboundTag": "direct",
+          "type": "field"
+        },
+        {
+          "ip": [
+            "geoip:private"
+          ],
+          "outboundTag": "block",
+          "type": "field"
+        },
+        {
+          "domain": [
+            "geosite:private"
+          ],
+          "outboundTag": "block",
+          "type": "field"
+        },
+        {
+          "outboundTag": "direct",
+          "protocol": [
+            "bittorrent"
+          ],
+          "type": "field"
+        }
+      ]
+    }
+  },
+  {
+    "dns": {
+      "queryStrategy": "UseIPv4",
+      "servers": [
+        "1.1.1.1",
+        "1.0.0.1"
+      ]
+    },
+    "inbounds": [
+      {
+        "listen": "127.0.0.1",
+        "port": 10808,
+        "protocol": "socks",
+        "settings": {
+          "udp": true
+        },
+        "sniffing": {
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ],
+          "enabled": true
+        },
+        "tag": "socks"
+      },
+      {
+        "listen": "127.0.0.1",
+        "port": 10809,
+        "protocol": "http",
+        "sniffing": {
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ],
+          "enabled": true
+        },
+        "tag": "http"
+      }
+    ],
+    "outbounds": [
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "cosmic-core-qq02jfg2.expresshost.cloud",
+              "port": 440,
+              "users": [
+                {
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision",
+                  "id": "256bd8e8-74bb-443f-a911-c49b5867c137"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "realitySettings": {
+            "fingerprint": "qq",
+            "publicKey": "CJd446q7lusbpu1VGTMQG8snBDprLy6k30ZQxXAQViM",
+            "serverName": "cosmic-core-qq02jfg2.expresshost.cloud",
+            "shortId": "5bff5d7611f5dc15"
+          },
+          "security": "reality",
+          "tcpSettings": {}
+        },
+        "tag": "proxy"
+      },
+      {
+        "protocol": "freedom",
+        "tag": "direct"
+      },
+      {
+        "protocol": "blackhole",
+        "tag": "block"
+      }
+    ],
+    "remarks": "🇵🇱 ex60",
     "routing": {
       "domainStrategy": "IPIfNonMatch",
       "rules": [
